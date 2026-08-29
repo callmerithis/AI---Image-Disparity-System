@@ -1,0 +1,66 @@
+﻿# ─── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# ─── Virtual Environment ──────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Environment Variables ────────────────────
+.env
+.env.*
+*.env
+
+# ─── AI / ML Models ───────────────────────────
+backend/models/*.onnx
+backend/models/*.caffemodel
+backend/models/*.prototxt
+backend/models/*.pb
+
+# ─── Node / Frontend ──────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# ─── Build Outputs ────────────────────────────
+dist/
+build/
+out/
+
+# ─── OS Files ─────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE / Editor ─────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ─── Logs ─────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Temp / Cache ─────────────────────────────
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
